@@ -9,3 +9,25 @@ coverage/
 .vscode/
 .idea/
 .DS_Store
+# Next.js
+.next/
+out/
+
+# TypeScript
+*.tsbuildinfo
+
+# Local environment files
+.env.local
+.env.*.local
+
+# Turbo & Build tools
+.turbo/
+.swc/
+.vercel/
+
+# Database files (if using SQLite)
+*.sqlite
+*.sqlite3
+
+# Certificates
+*.pem
